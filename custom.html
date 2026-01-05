@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Adventure</title>
+    <link rel="stylesheet" href="/static/styles2.css">
+</head>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const page = document.querySelector("section");
+        const links = document.querySelectorAll("a");
+
+        const flipSound = new Audio("/static/page-flip.mp3");
+        flipSound.preload = "auto";
+        flipSound.volume = 0.7;
+
+        links.forEach(link => {
+            link.addEventListener("click", e => {
+                e.preventDefault();
+
+                // rewind sound in case of multiple clicks
+                flipSound.currentTime = 0;
+
+                // play sound safely
+                flipSound.play().catch(err => {
+                    console.warn("Sound play blocked:", err);
+                });
+
+                // animate page
+                page.classList.add("turn");
+
+                // navigate AFTER animation + sound start
+                setTimeout(() => {
+                    window.location.href = link.href;
+                }, 650);
+            });
+        });
+    });
+</script>
+
+
+<body>
+    <header>
+        <h1>{{.Title}}</h1>
+    </header>
+    <main>
+        <section>
+            {{range .Paragraphs}}
+            <p>{{.}}</p>
+            {{end}}
+            <ul>
+                {{range .Options}}
+                <li><a href="/{{.Chapter}}">{{.Text}}</a></li>
+                {{end}}
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Book Adventure. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

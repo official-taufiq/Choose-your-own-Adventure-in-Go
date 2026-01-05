@@ -1,0 +1,165 @@
+{
+    "intro": {
+        "title": "The Road at Dusk",
+        "story": [
+            "The lantern flickered as you walked along the forest road, its pale light struggling against the thickening dusk.",
+            "Ashwood Forest had a reputation among travelers. People entered with full packs and confident steps, but few ever spoke of what they saw within.",
+            "Ahead, the road split in two. One path vanished into the forest’s heart, while the other climbed toward a ruined watchtower."
+        ],
+        "options": [
+            {
+                "text": "Take the path into the forest",
+                "arc": "forest"
+            },
+            {
+                "text": "Climb toward the ruined watchtower",
+                "arc": "watchtower"
+            }
+        ]
+    },
+    "forest": {
+        "title": "Whispers Among Trees",
+        "story": [
+            "The forest closed around you almost immediately, branches twisting overhead like grasping fingers.",
+            "Every step seemed louder than the last, and soon you were certain you were not alone.",
+            "A whisper carried your name through the trees."
+        ],
+        "options": [
+            {
+                "text": "Call out to the voice",
+                "arc": "figure"
+            },
+            {
+                "text": "Ignore it and move deeper",
+                "arc": "lost"
+            }
+        ]
+    },
+    "watchtower": {
+        "title": "The Broken Watchtower",
+        "story": [
+            "The climb was steep, but the view from the top stole your breath.",
+            "The watchtower stood in ruins, its stones worn smooth by time and wind.",
+            "Something glinted among the rubble near the base of the tower."
+        ],
+        "options": [
+            {
+                "text": "Investigate the glinting object",
+                "arc": "key"
+            },
+            {
+                "text": "Rest and observe the forest below",
+                "arc": "shadows"
+            }
+        ]
+    },
+    "figure": {
+        "title": "The Hidden One",
+        "story": [
+            "The whisper fell silent as a shadow separated itself from the trees.",
+            "A cloaked figure stood before you, its face hidden, its presence heavy with intent.",
+            "You sense that trusting this being will change everything."
+        ],
+        "options": [
+            {
+                "text": "Trust the figure",
+                "arc": "alliance"
+            },
+            {
+                "text": "Back away slowly",
+                "arc": "escape"
+            }
+        ]
+    },
+    "lost": {
+        "title": "Lost Paths",
+        "story": [
+            "The whispers fade, replaced by a suffocating silence.",
+            "The path twists until direction loses all meaning.",
+            "You stumble into a clearing lit by an eerie blue flame."
+        ],
+        "options": [
+            {
+                "text": "Approach the blue flame",
+                "arc": "flame"
+            }
+        ]
+    },
+    "key": {
+        "title": "The Old Key",
+        "story": [
+            "You uncover a heavy iron key, cold against your palm.",
+            "Strange symbols are carved into its surface.",
+            "You feel the key will unlock something important — though at a price."
+        ],
+        "options": [
+            {
+                "text": "Keep the key and descend",
+                "arc": "shadows"
+            }
+        ]
+    },
+    "shadows": {
+        "title": "Watching Shadows",
+        "story": [
+            "From the tower’s edge, shadows move unnaturally through the forest below.",
+            "Paths shift and trees bend as if alive.",
+            "You realize there may be no safe path forward."
+        ],
+        "options": [
+            {
+                "text": "Return to the forest",
+                "arc": "forest"
+            },
+            {
+                "text": "Leave Ashwood forever",
+                "arc": "escape"
+            }
+        ]
+    },
+    "flame": {
+        "title": "The Flame’s Truth",
+        "story": [
+            "The blue flame shows visions of travelers who came before you.",
+            "Some sought power, others knowledge, few sought freedom.",
+            "The forest awaits your decision."
+        ],
+        "options": [
+            {
+                "text": "Accept the forest’s power",
+                "arc": "power-ending"
+            },
+            {
+                "text": "Reject the visions and flee",
+                "arc": "escape"
+            }
+        ]
+    },
+    "alliance": {
+        "title": "Bound to the Forest",
+        "story": [
+            "The figure lowers its hood, revealing ember-bright eyes.",
+            "You walk together into Ashwood’s depths.",
+            "Legends will speak of a lantern-bearing guardian."
+        ],
+        "options": []
+    },
+    "power-ending": {
+        "title": "The Forest’s Gift",
+        "story": [
+            "The flame merges with your lantern, filling it with unearthly light.",
+            "You leave Ashwood changed forever.",
+            "The world beyond will never look the same."
+        ],
+        "options": []
+    },
+    "escape": {
+        "title": "Freedom at a Cost",
+        "story": [
+            "You leave Ashwood behind as dawn breaks.",
+            "The forest fades into mist, but its memory does not.",
+            "Some stories never truly end."
+        ],
+        "options": []
+    }
+}
